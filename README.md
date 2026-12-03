@@ -26,13 +26,4 @@ An interactive Streamlit web application that analyzes Boston crime incident dat
 - `crimes_by_hour.png`, `crime_heatmap.png`, `top_crimes.png` — Generated analytical charts
 - `requirements.txt` — Python package dependencies
 
-## How to Run Locally
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Saisreesannth/-boston-crime-pattern-analysis.git](https://github.com/Saisreesannth/-boston-crime-pattern-analysis.git)
-   cd -boston-crime-pattern-analysis
-Install the required libraries:
-pip install streamlit pandas matplotlib seaborn folium
-Run the Streamlit application:
-streamlit run pyproject.py
