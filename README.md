@@ -32,3 +32,7 @@ An interactive Streamlit web application that analyzes Boston crime incident dat
    ```bash
    git clone [https://github.com/Saisreesannth/-boston-crime-pattern-analysis.git](https://github.com/Saisreesannth/-boston-crime-pattern-analysis.git)
    cd -boston-crime-pattern-analysis
+Install the required libraries:
+pip install streamlit pandas matplotlib seaborn folium
+Run the Streamlit application:
+streamlit run pyproject.py
